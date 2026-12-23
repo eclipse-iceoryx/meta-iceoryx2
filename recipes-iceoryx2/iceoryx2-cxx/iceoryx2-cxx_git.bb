@@ -1,4 +1,4 @@
 require ${BPN}.inc
 
-SRCREV = "7b5c6061503a8429907e80d93f57cdf395d6dad2"
+SRCREV = "7eb9f5d90673d2b174151ceb170c2bde394e48cc"
 
